@@ -83,6 +83,7 @@
 
 ## 📫 Let's connect
 
+[![Website](https://img.shields.io/badge/Website-imlostfromlight.github.io-000000?logo=githubpages&logoColor=white)](https://imlostfromlight.github.io)
 [![Telegram](https://img.shields.io/badge/Telegram-@ImShanti-26A5E4?logo=telegram&logoColor=white)](https://t.me/ImShanti)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shyntemir_Nadyrkhan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shyntemir-nadyrkhan-625908253)
 [![GitHub](https://img.shields.io/badge/GitHub-imlostfromlight-181717?logo=github)](https://github.com/imlostfromlight)
