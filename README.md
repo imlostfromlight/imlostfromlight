@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Lost from Light 👋</h1>
+<h1 align="center">Hi, I'm Nadyrkhan Shyntemir 👋</h1>
 
 <p align="center">
   <b>Software Engineer · AI Researcher · Forward Deployed Engineer</b><br/>
@@ -17,13 +17,16 @@
 - 🧠 **AI research** — computer vision, deepfake detection, forecasting
 - 🛠️ **SWE / FDE** — I take a problem from customer conversation to deployed product, full stack
 - 🔐 Security-minded: pentesting, SIEM, IoT defense, network attacks and mitigation
-- 🏆 Hackathon winner: AIESEC 2026 (1st), GameDev vs GovTech 2022 (1st), SU Game Jam 2021 (Best Junior Team)
+- 🎖️ Reserve army officer
+- 💼 Full Stack Engineer at **truemasters.kz** (2026–now) · FDE (2024–now) · Full Stack Engineer at **Oysyn** (2023–2024)
+- 🏆 Hackathon winner: AIESEC 2026 (1st), Decentrathon 2025 (2nd), GameDev vs GovTech 2022 (1st), SU Game Jam 2021 (Best Junior Team)
 
 ## 🏆 Hackathon wins
 
 | Event | Result |
 |-------|--------|
 | **AIESEC 2026** | 🥇 1st place — [Полка.ai](https://github.com/imlostfromlight/polka_ai) (AI assistant for sales reps) |
+| **Decentrathon 2025** | 🥈 2nd place |
 | **GameDev vs GovTech Hackathon** (Terricon Valley, Karaganda, Sep 2022) | 🥇 1st place |
 | **SU Game Jam 2021** (Satpayev University) | 🏅 Winner, *Best Junior Team* nomination + 50,000 ₸ study grant |
 
@@ -32,6 +35,7 @@
 | Project | What it is | Stack |
 |---------|-----------|-------|
 | [🛒 Polka.ai](https://github.com/imlostfromlight/polka_ai) 🏆 | AIESEC 2026 winner: recommends which products to place in which stores and forecasts sales (error 1.57× vs 2.61× baseline) | Python, ML |
+| [📝 OneContract](https://github.com/imlostfromlight/onecontract) | E-signature and contract platform for Kazakhstan: ECP/KalkanCrypt and SIGEX signing, SMS-OTP signing, org/manager/customer roles, AI document summaries | Django, KalkanCrypt |
 | [🕵️ Deepfake Image Detector](https://github.com/imlostfromlight/Deepfake-image-detector) | Detects fake faces in images, live video and calls with CLIP + LoRA and Grad-CAM explainability | PyTorch, Django, React |
 | [🔍 Malicious QR Detector](https://github.com/imlostfromlight/Detection-of-malicious-QR-codes) | Quishing protection: heuristics + VirusTotal + Google Safe Browsing | Django, React |
 | [🛡️ ARP Guard](https://github.com/imlostfromlight/ARP_Guard) | Real-time ARP spoofing detection and protection with an attack lab | FastAPI, Scapy, React |
