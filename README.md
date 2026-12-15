@@ -7,8 +7,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/🏆_AIESEC_2026-1st_place-gold?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/🏆_Terricon_Valley_Hackathon-1st_place-gold?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/🏆_Satpayev_University_Hackathon-1st_place-gold?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🏆_GameDev_vs_GovTech_2022-1st_place-gold?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🏆_SU_Game_Jam_2021-Best_Junior_Team-gold?style=for-the-badge" />
 </p>
 
 ## 🧭 About me
@@ -17,20 +17,21 @@
 - 🧠 **AI research** — computer vision, deepfake detection, forecasting
 - 🛠️ **SWE / FDE** — I take a problem from customer conversation to deployed product, full stack
 - 🔐 Security-minded: pentesting, SIEM, IoT defense, network attacks and mitigation
-- 🏆 Three 1st-place hackathon wins
+- 🏆 Hackathon winner: AIESEC 2026 (1st), GameDev vs GovTech 2022 (1st), SU Game Jam 2021 (Best Junior Team)
 
 ## 🏆 Hackathon wins
 
 | Event | Result |
 |-------|--------|
-| **AIESEC 2026** | 🥇 1st place — [AIESEC_hackathon](https://github.com/imlostfromlight/AIESEC_hackathon) |
-| **Terricon Valley Hackathon** | 🥇 1st place |
-| **Satpayev University Hackathon** | 🥇 1st place |
+| **AIESEC 2026** | 🥇 1st place — [Полка.ai](https://github.com/imlostfromlight/polka_ai) (AI assistant for sales reps) |
+| **GameDev vs GovTech Hackathon** (Terricon Valley, Karaganda, Sep 2022) | 🥇 1st place |
+| **SU Game Jam 2021** (Satpayev University) | 🏅 Winner, *Best Junior Team* nomination + 50,000 ₸ study grant |
 
 ## 🚀 Featured projects
 
 | Project | What it is | Stack |
 |---------|-----------|-------|
+| [🛒 Polka.ai](https://github.com/imlostfromlight/polka_ai) 🏆 | AIESEC 2026 winner: recommends which products to place in which stores and forecasts sales (error 1.57× vs 2.61× baseline) | Python, ML |
 | [🕵️ Deepfake Image Detector](https://github.com/imlostfromlight/Deepfake-image-detector) | Detects fake faces in images, live video and calls with CLIP + LoRA and Grad-CAM explainability | PyTorch, Django, React |
 | [🔍 Malicious QR Detector](https://github.com/imlostfromlight/Detection-of-malicious-QR-codes) | Quishing protection: heuristics + VirusTotal + Google Safe Browsing | Django, React |
 | [🛡️ ARP Guard](https://github.com/imlostfromlight/ARP_Guard) | Real-time ARP spoofing detection and protection with an attack lab | FastAPI, Scapy, React |
@@ -78,6 +79,8 @@
 
 ## 📫 Let's connect
 
+[![Telegram](https://img.shields.io/badge/Telegram-@ImShanti-26A5E4?logo=telegram&logoColor=white)](https://t.me/ImShanti)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shyntemir_Nadyrkhan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shyntemir-nadyrkhan-625908253)
 [![GitHub](https://img.shields.io/badge/GitHub-imlostfromlight-181717?logo=github)](https://github.com/imlostfromlight)
 
 > Open to AI engineering, FDE and security-minded SWE roles and collaborations.
