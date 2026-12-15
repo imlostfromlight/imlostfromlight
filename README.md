@@ -74,13 +74,6 @@
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4)
 ![Scapy](https://img.shields.io/badge/Scapy-informational)
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=imlostfromlight&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imlostfromlight&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ## 📫 Let's connect
 
 [![Website](https://img.shields.io/badge/Website-imlostfromlight.github.io-000000?logo=githubpages&logoColor=white)](https://imlostfromlight.github.io)
