@@ -1,29 +1,30 @@
-# Shyntemir Nadyrkhan
+<h1 align="center">Shyntemir Nadyrkhan</h1>
 
-<p>
-  <img alt="AIESEC 2026: 1st place" src="https://img.shields.io/badge/AIESEC_2026-1st_place-d4a017?style=for-the-badge">
-  <img alt="Decentrathon 2025: 2nd place" src="https://img.shields.io/badge/Decentrathon_2025-2nd_place-8a94a6?style=for-the-badge">
-  <img alt="GameDev vs GovTech 2022: 1st place" src="https://img.shields.io/badge/GameDev_vs_GovTech_2022-1st_place-d4a017?style=for-the-badge">
-  <img alt="SU Game Jam 2021: Best Junior Team" src="https://img.shields.io/badge/SU_Game_Jam_2021-Best_Junior_Team-2348c9?style=for-the-badge">
+<p align="center">
+  <img alt="AIESEC 2026: 1st place" src="https://img.shields.io/badge/🏆_AIESEC_2026-1st_place-gold?style=for-the-badge" />
+  <img alt="Decentrathon 2025: 2nd place" src="https://img.shields.io/badge/🥈_Decentrathon_2025-2nd_place-silver?style=for-the-badge" />
+  <img alt="GameDev vs GovTech 2022: 1st place" src="https://img.shields.io/badge/🏆_GameDev_vs_GovTech_2022-1st_place-gold?style=for-the-badge" />
+  <img alt="SU Game Jam 2021: Best Junior Team" src="https://img.shields.io/badge/🏆_SU_Game_Jam_2021-Best_Junior_Team-gold?style=for-the-badge" />
 </p>
 
 Full-stack engineer from Almaty. I build web products and AI features with **Python (Django REST Framework, FastAPI)** and **React / TypeScript**, from the first talk with the customer to a working release.
 
 - Full Stack Engineer at **truemasters.kz** since June 2026, and self-employed Forward Deployed Engineer since 2024
 - Before that: Full Stack Engineer at **Oysyn**, a plagiarism detection service
+- 🏆 Hackathon winner: AIESEC 2026 (1st), Decentrathon 2025 (2nd), GameDev vs GovTech 2022 (1st), SU Game Jam 2021 (Best Junior Team)
 - Diploma in Cybersecurity, Astana IT University
 - Open to remote full-stack, FDE and AI roles
 
 **[Website](https://imlostfromlight.github.io)** · **[CV (PDF)](https://imlostfromlight.github.io/Shyntemir-Nadyrkhan-CV.pdf)** · **[Telegram](https://t.me/ImShanti)** · **[LinkedIn](https://www.linkedin.com/in/shyntemir-nadyrkhan-625908253)** · **[Email](mailto:nadyrkhans@gmail.com)**
 
-## 🏆 4 hackathon awards, 2 first places
+## 🏆 Hackathon wins
 
-| | Hackathon | Result |
-|---|---|---|
-| 🥇 | **AIESEC 2026** | **1st place** with [Polka.ai](https://github.com/imlostfromlight/polka_ai), team project · [demo](https://polka-ai.pages.dev/) |
-| 🥈 | **Decentrathon 2025** | **2nd place** |
-| 🥇 | **GameDev vs GovTech 2022**, Terricon Valley, Karaganda | **1st place** |
-| 🏅 | **SU Game Jam 2021**, Satpayev University | **Best Junior Team** and a 50,000 ₸ study grant |
+| Event | Result |
+|-------|--------|
+| **AIESEC 2026** | 🥇 1st place with [Polka.ai](https://github.com/imlostfromlight/polka_ai), an AI assistant for sales reps (team project, [demo](https://polka-ai.pages.dev/)) |
+| **Decentrathon 2025** | 🥈 2nd place |
+| **GameDev vs GovTech Hackathon** (Terricon Valley, Karaganda, Sep 2022) | 🥇 1st place |
+| **SU Game Jam 2021** (Satpayev University) | 🏅 Winner, *Best Junior Team* nomination + 50,000 ₸ study grant |
 
 ## Projects
 
