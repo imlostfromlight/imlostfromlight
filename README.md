@@ -1,5 +1,12 @@
 # Shyntemir Nadyrkhan
 
+<p>
+  <img alt="AIESEC 2026: 1st place" src="https://img.shields.io/badge/AIESEC_2026-1st_place-d4a017?style=for-the-badge">
+  <img alt="Decentrathon 2025: 2nd place" src="https://img.shields.io/badge/Decentrathon_2025-2nd_place-8a94a6?style=for-the-badge">
+  <img alt="GameDev vs GovTech 2022: 1st place" src="https://img.shields.io/badge/GameDev_vs_GovTech_2022-1st_place-d4a017?style=for-the-badge">
+  <img alt="SU Game Jam 2021: Best Junior Team" src="https://img.shields.io/badge/SU_Game_Jam_2021-Best_Junior_Team-2348c9?style=for-the-badge">
+</p>
+
 Full-stack engineer from Almaty. I build web products and AI features with **Python (Django REST Framework, FastAPI)** and **React / TypeScript**, from the first talk with the customer to a working release.
 
 - Full Stack Engineer at **truemasters.kz** since June 2026, and self-employed Forward Deployed Engineer since 2024
@@ -8,6 +15,15 @@ Full-stack engineer from Almaty. I build web products and AI features with **Pyt
 - Open to remote full-stack, FDE and AI roles
 
 **[Website](https://imlostfromlight.github.io)** · **[CV (PDF)](https://imlostfromlight.github.io/Shyntemir-Nadyrkhan-CV.pdf)** · **[Telegram](https://t.me/ImShanti)** · **[LinkedIn](https://www.linkedin.com/in/shyntemir-nadyrkhan-625908253)** · **[Email](mailto:nadyrkhans@gmail.com)**
+
+## 🏆 4 hackathon awards, 2 first places
+
+| | Hackathon | Result |
+|---|---|---|
+| 🥇 | **AIESEC 2026** | **1st place** with [Polka.ai](https://github.com/imlostfromlight/polka_ai), team project · [demo](https://polka-ai.pages.dev/) |
+| 🥈 | **Decentrathon 2025** | **2nd place** |
+| 🥇 | **GameDev vs GovTech 2022**, Terricon Valley, Karaganda | **1st place** |
+| 🏅 | **SU Game Jam 2021**, Satpayev University | **Best Junior Team** and a 50,000 ₸ study grant |
 
 ## Projects
 
@@ -38,7 +54,3 @@ Client work is under NDA: map-based emergency forecasting, civil defence plannin
 **AI / ML:** PyTorch, scikit-learn, XGBoost, Transformers  
 **Data and tools:** PostgreSQL, PostGIS, Elasticsearch, MongoDB, Docker  
 **Also:** Flutter, React Native, Nmap, Scapy, Wazuh
-
-## Hackathons
-
-AIESEC 2026, 1st place · Decentrathon 2025, 2nd place · GameDev vs GovTech 2022, 1st place · SU Game Jam 2021, Best Junior Team
